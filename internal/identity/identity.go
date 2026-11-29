@@ -6,6 +6,7 @@ import (
 	"encoding/hex"
 	"encoding/json"
 	"fmt"
+	"io"
 	"slices"
 	"strconv"
 	"strings"
@@ -48,6 +49,13 @@ func CanonicalizeJSON(in []byte) ([]byte, error) {
 	dec.UseNumber()
 	if err := dec.Decode(&v); err != nil {
 		return nil, fmt.Errorf("canonicalize decode: %w", err)
+	}
+	var extra any
+	if err := dec.Decode(&extra); err != io.EOF {
+		if err == nil {
+			return nil, fmt.Errorf("canonicalize decode: multiple JSON values")
+		}
+		return nil, fmt.Errorf("canonicalize decode: trailing content: %w", err)
 	}
 	return marshalCanonical(v)
 }
