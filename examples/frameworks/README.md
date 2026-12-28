@@ -6,20 +6,20 @@ ticket, and email an internal summary after approval.
 Compatibility is re-checked weekly against the newest release of each framework.
 
 <!-- matrix:start -->
-Last checked: 2026-12-21.
+Last checked: 2026-12-28.
 
 Kernel `0.42.3`, Python SDK `0.29.2`, TypeScript SDK `0.28.1`
 
 | Framework | Tested | Status |
 | --- | --- | --- |
-| Claude Agent SDK (Python) | 0.2.200 | ✅ |
-| CrewAI | 1.15.54 | ✅ |
+| Claude Agent SDK (Python) | 0.2.205 | ✅ |
+| CrewAI | 1.15.56 | ✅ |
 | LangChain (Python) | 1.7.1 | ✅ |
-| OpenAI Agents SDK (Python) | 0.28.0 | ✅ |
-| Pydantic AI | 2.83.0 | ✅ |
-| Vercel AI SDK | 7.1.15 | ✅ |
-| Claude Agent SDK (TypeScript) | 0.3.353 | ✅ |
-| LangChain.js | 1.6.13 | ✅ |
+| OpenAI Agents SDK (Python) | 0.30.0 | ✅ |
+| Pydantic AI | 2.85.0 | ✅ |
+| Vercel AI SDK | 7.1.21 | ✅ |
+| Claude Agent SDK (TypeScript) | 0.3.358 | ✅ |
+| LangChain.js | 1.6.14 | ✅ |
 | Mastra | 1.91.0 | ✅ |
-| OpenAI Agents SDK (TypeScript) | 0.24.0 | ✅ |
+| OpenAI Agents SDK (TypeScript) | 0.25.0 | ✅ |
 <!-- matrix:end -->
